@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<robot name="vehicle" xmlns:xacro="http://ros.org/wiki/xacro">
+  <xacro:arg name="config_dir" default="$(find nissan_sensor_kit_description)/config"/>
+  <xacro:property name="calibration" value="${xacro.load_yaml('$(arg config_dir)/sensors_calibration.yaml')}"/>
+
+  <xacro:macro name="nissan_sensor_frame" params="name">
+    <xacro:property name="pose" value="${calibration['base_link'][name]}"/>
+    <link name="${name}"/>
+    <joint name="${name}_joint" type="fixed">
+      <parent link="base_link"/>
+      <child link="${name}"/>
+      <origin xyz="${pose['x']} ${pose['y']} ${pose['z']}"
+              rpy="${pose['roll']} ${pose['pitch']} ${pose['yaw']}"/>
+    </joint>
+  </xacro:macro>
+
+  <xacro:nissan_sensor_frame name="os_lidar"/>
+  <xacro:nissan_sensor_frame name="c2_camera_link"/>
+</robot>

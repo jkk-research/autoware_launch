@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://ros.org/wiki/xacro">
+  <!-- vehicle body -->
+  <link name="ground_link"/>
+  <joint name="ground_to_base_joint" type="fixed">
+    <parent link="ground_link"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 0.3301" rpy="0 0 0"/>
+  </joint>
+
+  <link name="base_link">
+    <visual>
+      <!-- Align the rear axle center with base_link. -->
+      <origin xyz="-0.02115 -0.000225 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://nissan_vehicle_description/mesh/Nissan_Leaf_Simulation_02_06.obj" scale="1 1 1"/>
+      </geometry>
+    </visual>
+  </link>
+</robot>
