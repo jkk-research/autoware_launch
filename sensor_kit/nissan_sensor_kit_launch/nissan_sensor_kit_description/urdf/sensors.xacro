@@ -16,4 +16,7 @@
 
   <xacro:nissan_sensor_frame name="os_lidar"/>
   <xacro:nissan_sensor_frame name="c2_camera_link"/>
+  <xacro:nissan_sensor_frame name="duro_gps"/>
+  <xacro:nissan_sensor_frame name="FP_POI"/>
+  <xacro:nissan_sensor_frame name="nova_gps"/>
 </robot>

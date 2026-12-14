@@ -13,3 +13,24 @@ base_link:
     roll: -1.57079632679
     pitch: 0.0
     yaw: -1.57079632679
+  duro_gps:
+    x: -0.163
+    y: 0.0
+    z: 1.167
+    roll: 0.0
+    pitch: 0.0
+    yaw: 0.0261799
+  FP_POI:
+    x: 1.809
+    y: -0.371
+    z: 1.294
+    roll: 0.0
+    pitch: 0.0
+    yaw: 0.0
+  nova_gps:
+    x: 0.0
+    y: 0.0
+    z: 0.692
+    roll: 0.0
+    pitch: 0.0
+    yaw: 0.0
